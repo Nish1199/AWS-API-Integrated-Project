@@ -1,0 +1,16 @@
+## Visual Studio / .NET build artifacts
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Test / coverage output
+[Tt]est[Rr]esult*/
+coverage*
+
+## Local configuration with secrets
+appsettings.Local.json
+*.env
